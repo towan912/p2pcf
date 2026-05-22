@@ -23,15 +23,15 @@
   "devDependencies": {
     "airtap": "^4.0.4",
     "browserify": "^17.0.0",
-    "esbuild": "^0.14.51",
+    "esbuild": "^0.28.0",
     "lint-staged": "^12.3.7",
     "prettier": "^2.7.1",
     "prettier-standard": "^15.0.1",
     "standard": "^17.0.0",
-    "start-server-and-test": "^1.14.0",
+    "start-server-and-test": "^3.0.5",
     "tape": "^5.5.3",
     "tinyify": "^3.1.0",
-    "wrangler": "2.0.22"
+    "wrangler": "4.93.1"
   },
   "repository": {
     "type": "git",
